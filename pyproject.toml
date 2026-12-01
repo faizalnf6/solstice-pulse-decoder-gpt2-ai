@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solstice-pulse"
+version = "0.1.0"
+description = "A GPT-2-style decoder-only Transformer language model."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "torch>=2.2",
+  "numpy",
+  "tqdm",
+  "pyyaml",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy"]
+serving = ["fastapi", "uvicorn"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

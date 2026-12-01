@@ -1,0 +1,21 @@
+# SolsticePulse
+
+A GPT-2-style decoder-only Transformer language model implemented in PyTorch.
+
+## Install
+
+```bash
+pip install -e ".[dev]"
+```
+
+## Train
+
+```bash
+python scripts/train.py --config configs/model/solstice_pulse_small.yaml
+```
+
+## Generate
+
+```bash
+python scripts/generate.py --checkpoint checkpoints/model.pt --prompt "Hello"
+```
