@@ -21,5 +21,5 @@ python scripts/generate.py --checkpoint checkpoints/model.pt --prompt "Hello"
 ```
 
 ## Attribution
-- Mistral Vibe
-  Model source code init and planed continuous development support.
+- Mistral Vibe <br>
+Model source code init and planed continuous development support.
