@@ -1,0 +1,7 @@
+vocab_size: 50257
+max_position_embeddings: 2048
+hidden_size: 1280
+num_attention_heads: 20
+intermediate_size: 5120
+num_hidden_layers: 36
+dropout_rate: 0.1
