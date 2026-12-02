@@ -25,7 +25,7 @@ python scripts/generate.py --checkpoint checkpoints/model.pt --prompt "Hello"
 Model source code init and planed continuous development support.
 
 ## LICENSE
-This project is licensed using CC0 Universal V1.0 for spread protection against ilegal activity.
+This project is licensed using CC0 V1.0 Universal for spread protection against ilegal activity.
 
 Using source code for malicious deeds is discouraged. Unbenefit for greater goods, instead continue using time and resources excees the boundary set by public deeds set example good conduct.
 
