@@ -19,3 +19,7 @@ python scripts/train.py --config configs/model/solstice_pulse_small.yaml
 ```bash
 python scripts/generate.py --checkpoint checkpoints/model.pt --prompt "Hello"
 ```
+
+## Attribution
+- Mistral Vibe
+  Model source code init and planed continuous development support.
